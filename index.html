@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071018">
+  <meta name="description" content="Aomori GT Racing — a Japanese-inspired GT racing game.">
+  <title>Aomori GT Racing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="app">
+    <section class="splash" id="splash" aria-label="Aomori GT Racing startup screen">
+      <div class="splash__image" aria-hidden="true"></div>
+      <div class="splash__shade" aria-hidden="true"></div>
+      <div class="splash__topline">
+        <span class="series-mark">JRS <i>・</i> JAPANESE RACING SERIES</span>
+        <span class="edition">RACING SIMULATOR</span>
+      </div>
+      <div class="splash__content">
+        <p class="eyebrow"><span></span> THE RACE IS YOURS</p>
+        <h1>AOMORI <strong>GT</strong><br><em>RACING</em></h1>
+        <p class="subtitle">JAPAN. SPEED. COMPETITION.</p>
+        <button class="start-button" id="startButton" type="button">
+          <span>START GAME</span><b aria-hidden="true">↗</b>
+        </button>
+        <p class="start-hint">PRESS ENTER TO START</p>
+      </div>
+      <div class="splash__footer">
+        <span>JRS MOTORSPORTS PROJECT</span>
+        <span class="version">PRE-ALPHA <i>•</i> BUILD 001</span>
+      </div>
+    </section>
+
+    <section class="boot-screen hidden" id="bootScreen" aria-live="polite">
+      <div class="boot-mark">JRS<span> / </span>01</div>
+      <p class="boot-kicker">AOMORI GT RACING</p>
+      <h2>WELCOME TO THE GRID.</h2>
+      <p class="boot-copy">The racing experience is under construction.<br>First stop: the cars, circuits, and the road to race day.</p>
+      <div class="boot-line"><span></span></div>
+      <p class="boot-status">PROTOTYPE INITIALIZED <b>●</b></p>
+      <button class="back-button" id="backButton" type="button">← BACK TO START</button>
+    </section>
+  </main>
+  <script src="./main.js"></script>
+</body>
+</html>
